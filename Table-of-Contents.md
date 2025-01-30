@@ -8,4 +8,4 @@
 
 [Some Areas in Machine Learning That Are Interesting](https://github.com/QuantisX/Team-6/wiki/Some-Areas-in-Machine-learning-that-are-Interesting): _Kane Freeminn_ - An exploration of interesting aspects of Machine Learning.
 
-[Types of Machine Learning](https://github.com/QuantisX/Team-6/wiki/Types-of-Machine-Learning): _Amina Kamal Idrissi_ - Expounding on the different types of machine learning: supervised, unsupervised, and deep learning. 
+[Types of Machine Learning](https://github.com/QuantisX/Team-6/wiki/Types-of-Machine-Learning): _Amina Kamal Idrissi_ - Expounding on the different types of Machine Learning: supervised, unsupervised, and deep learning. 

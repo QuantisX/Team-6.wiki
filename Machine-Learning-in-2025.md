@@ -1,1 +1,0 @@
-Team 6's informational wiki on Machine Learning.

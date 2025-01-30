@@ -12,17 +12,25 @@ A combination of these two practices is k-clustering, an unsupervised machine le
 
 This cycle of pattern detecting in compressed data provides an argument for using data compression as a benchmark of “general intelligence” of artificial intelligences– how accurately they match or surpass human intelligence. 
 
+![https://images.javatpoint.com/tutorial/machine-learning/images/k-means-clustering-algorithm-in-machine-learning.png](https://images.javatpoint.com/tutorial/machine-learning/images/k-means-clustering-algorithm-in-machine-learning.png)
+
 ***
 
 # Data Mining
 Machine learning and Data Mining overlap in some of their methodology, but the primary difference is that machine learning makes predictions trained on known properties of data, while data mining is concerned with discovering unknown properties of data. Machine learning is generally more flexible in its capabilities than data mining.
+
+![https://images.prismic.io/turing/65980a5e531ac2845a27259f_Data_Mining_11zon_9881b929bf.webp?auto=format,compress](https://images.prismic.io/turing/65980a5e531ac2845a27259f_Data_Mining_11zon_9881b929bf.webp?auto=format,compress)
 
 ***
 
 # Statistics
 Theoretically, the two are similar: both perform predictions based off of a data set. Statistics makes inferences based on a sample of a population of data. Machine learning, however, looks for predictive patterns in the data. These inferences in turn shape future interaction with data taken in.
 
+![https://i.sstatic.net/7U552.png](https://i.sstatic.net/7U552.png)
+
 ***
 
 # Applications to Non-Technical Fields
 As machine learning becomes more advanced, we are beginning to see applications arise in additional fields outside of the tech sphere: agriculture, anatomy, astronomy, banking, climate science, fraud detection, DNA sequencing, healthcare, linguistics, marketing, speech recognition, telecommunications, and many others. For example, machine learning has been a useful investigative tool in evacuation design for disasters of both small and large scale. 
+
+![https://sdk.finance/wp-content/uploads/2021/06/machine-learning-based-fraud-prevention-systems-1.png](https://sdk.finance/wp-content/uploads/2021/06/machine-learning-based-fraud-prevention-systems-1.png)

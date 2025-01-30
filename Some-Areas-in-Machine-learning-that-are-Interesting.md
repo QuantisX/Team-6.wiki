@@ -1,4 +1,4 @@
-# Anomaly detection
+# **Anomaly detection**
 
 Anomaly detection is data analysis part of machine learning that is mostly utilized in Cybersecurity, medicine, law enforcement, disease analysis and more. 
 
@@ -10,7 +10,7 @@ However Anomaly detection system requires a broad set of data to be able to iden
 
 ***
 
-## Reinforcement learning 
+# Reinforcement learning 
 
 Reinforcement Learning (RL) is another field of machine learning focused on how to make decisions by interaction with the environment and receiving feedback in the form of rewards or penalties. This type of learning has achieved remarkable success in training the machine to play complex games like Chess and video games, often surpassing human performance. It is also used to train robots for tasks such as navigation and autonomous driving and more. 
 
@@ -21,7 +21,7 @@ It is a dynamic and evolving area of Machine learning that enables the machine t
 
 ***
 
-### Sources 
+# Sources 
 
 https://en.wikipedia.org/wiki/Anomaly_detection
 

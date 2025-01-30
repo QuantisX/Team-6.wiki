@@ -21,6 +21,7 @@ Some people may not fully comprehend how AI works, leading to exaggerated fears 
 Public discourse and media coverage:
 Prominent figures discussing the potential dangers of AI, along with sensationalized media reports, can contribute to heightened public concern. 
 
+
 ### 
 **What can be done to address these fears:**
 

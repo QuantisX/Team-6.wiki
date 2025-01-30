@@ -124,3 +124,9 @@ points in large datasets.
 
 Dimensionality reduction is an unsupervised learning technique that reduces the number of
 features, or dimensions, in a dataset.
+
+
+### Other Sections
+[Table of Contents](https://github.com/QuantisX/Team-6/wiki/Table-of-Contents)
+
+[Machine Learning Home](https://github.com/QuantisX/Team-6/wiki/Machine-Learning-Home)

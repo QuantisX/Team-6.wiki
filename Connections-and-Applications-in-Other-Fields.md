@@ -50,4 +50,5 @@ https://en.wikipedia.org/wiki/Artificial_general_intelligence
 
 ### Other Sections
 [Table of Contents](https://github.com/QuantisX/Team-6/wiki/Table-of-Contents)
+
 [Machine Learning Home](https://github.com/QuantisX/Team-6/wiki/Machine-Learning-Home)

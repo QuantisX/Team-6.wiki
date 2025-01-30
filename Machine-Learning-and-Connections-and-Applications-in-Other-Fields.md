@@ -34,3 +34,12 @@ Theoretically, the two are similar: both perform predictions based off of a data
 As machine learning becomes more advanced, we are beginning to see applications arise in additional fields outside of the tech sphere: agriculture, anatomy, astronomy, banking, climate science, fraud detection, DNA sequencing, healthcare, linguistics, marketing, speech recognition, telecommunications, and many others. For example, machine learning has been a useful investigative tool in evacuation design for disasters of both small and large scale. 
 
 ![https://sdk.finance/wp-content/uploads/2021/06/machine-learning-based-fraud-prevention-systems-1.png](https://sdk.finance/wp-content/uploads/2021/06/machine-learning-based-fraud-prevention-systems-1.png)
+
+### Sources
+https://en.wikipedia.org/wiki/K-means_clustering
+
+https://en.wikipedia.org/wiki/Machine_learning
+
+https://en.wikipedia.org/wiki/Unsupervised_learning
+
+https://en.wikipedia.org/wiki/Artificial_general_intelligence

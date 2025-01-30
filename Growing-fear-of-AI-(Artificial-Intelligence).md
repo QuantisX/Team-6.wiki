@@ -28,3 +28,8 @@ Increasing public understanding of how AI functions, its limitations, and the et
 
 Regulation and ethical guidelines:
 Establishing clear frameworks for responsible AI development and use to mitigate potential risks. 
+
+### Other Sections
+[Table of Contents](https://github.com/QuantisX/Team-6/wiki/Table-of-Contents)
+
+[Machine Learning Home](https://github.com/QuantisX/Team-6/wiki/Machine-Learning-Home)

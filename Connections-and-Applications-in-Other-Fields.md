@@ -35,6 +35,10 @@ As machine learning becomes more advanced, we are beginning to see applications 
 
 ![https://sdk.finance/wp-content/uploads/2021/06/machine-learning-based-fraud-prevention-systems-1.png](https://sdk.finance/wp-content/uploads/2021/06/machine-learning-based-fraud-prevention-systems-1.png)
 
+
+***
+
+
 ### Sources
 https://en.wikipedia.org/wiki/K-means_clustering
 

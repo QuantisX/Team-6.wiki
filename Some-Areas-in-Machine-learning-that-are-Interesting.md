@@ -21,8 +21,14 @@ It is a dynamic and evolving area of Machine learning that enables the machine t
 
 ***
 
-# Sources 
+### Sources 
 
 https://en.wikipedia.org/wiki/Anomaly_detection
 
 https://en.wikipedia.org/wiki/Reinforcement_learning
+
+
+### Other Sections
+[Table of Contents](https://github.com/QuantisX/Team-6/wiki/Table-of-Contents)
+
+[Machine Learning Home](https://github.com/QuantisX/Team-6/wiki/Machine-Learning-Home)
